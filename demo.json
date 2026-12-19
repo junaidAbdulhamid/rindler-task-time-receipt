@@ -1,0 +1,17 @@
+{
+  "wall_seconds": 180,
+  "sessions": [
+    {"id":"local-search","start":0,"end":180,"spans":[
+      {"start":0,"end":50,"state":"agent_work"},
+      {"start":50,"end":110,"state":"waiting_for_human"},
+      {"start":110,"end":130,"state":"human_attention"},
+      {"start":130,"end":180,"state":"agent_work"}
+    ]},
+    {"id":"export-preview","start":20,"end":150,"spans":[
+      {"start":20,"end":70,"state":"agent_work"},
+      {"start":70,"end":120,"state":"waiting_for_human"},
+      {"start":120,"end":140,"state":"human_attention"},
+      {"start":140,"end":150,"state":"agent_work"}
+    ]}
+  ]
+}
